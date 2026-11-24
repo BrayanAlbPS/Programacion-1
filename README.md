@@ -4,6 +4,31 @@ desarrollados durante la materia de Programacion 1.
 Los ejercicios estan organizados por temas, y cada
 programa se encuentra en su propia carpeta.
 
+## Contenido
+| Programa | Función |
+| --- | --- |
+| `BlackJack` | Juego de blackjack con texto |
+| `Clima` | En base a unos datos te muestra una ventana grafica sobre el clima |
+| `DiaSemana` | En base a la fecha que pones, te dice el dia en el que cae |
+| `Gato` | Juego del gato para 2 jugadores |
+| `JuegoLuces` | Juego donde prendes y apagas luces hasta que todas esten apagadas |
+
+## Requisitos
+python 3.15.2
+
+## Como ejecutar los programas
+Solo dale al boton de empezar los programas de pyhton
+
+## Ejemplo de funcionamiento
+- [x] Si no se muestra ningun error, el codigo esta perfectamente bien
+- [x] Se mostraran las ventanas correspondientes
+- [x] En la ventana de comandos se veran las instrucciones o el juego de texto del programa
+
+![Captura de ejecución](../../Downloads/Captura/CapturaB.png)
+
+## Autor
+Brayan Alberto Peralta Salazar
+
 ## Programas incluidos
 
 ### BlackJack
